@@ -38,7 +38,7 @@ export const providerCatalog = [
   { id: "perplexity", label: "Perplexity", model: "sonar" },
   { id: "alibaba", label: "Alibaba", model: "qwen3.8-flash" },
   { id: "baseten", label: "Baseten", model: "zai-org/GLM-5.3" },
-  { id: "minimax", label: "MiniMax", model: "MiniMax-M3.1-Flash-Preview" },
+  { id: "minimax", label: "MiniMax", model: "MiniMax-M3.1-Flash" },
   { id: "moonshotai", label: "Moonshot AI", model: "kimi-k3" },
   { id: "zai", label: "Z.AI", model: "glm-5.3-flash" },
   { id: "huggingface", label: "Hugging Face", model: "moonshotai/Kimi-K3" },

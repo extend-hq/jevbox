@@ -91,11 +91,11 @@ Reviewed against official provider documentation on 2026-09-29. These are initia
 | Perplexity | `sonar` | [Compatibility and migration](https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/overview) |
 | Alibaba | `qwen3.8-flash` | [Model releases](https://www.alibabacloud.com/help/en/model-studio/newly-released-models) |
 | Baseten | `zai-org/GLM-5.3` | [Model APIs](https://docs.baseten.co/inference/model-apis/overview) |
-| MiniMax | `MiniMax-M3.1-Flash-Preview` | [Current API reference](https://platform.minimax.io/docs/api-reference/text-openai-api) |
+| MiniMax | `MiniMax-M3.1-Flash` | [Current API reference](https://platform.minimax.io/docs/api-reference/text-openai-api) |
 | Moonshot AI | `kimi-k3` | [Quickstart](https://platform.kimi.ai/docs/overview) |
 | Z.AI | `glm-5.3-flash` | [Model reference](https://docs.z.ai/guides/vlm/glm-5.3-flash) |
 | Hugging Face | `moonshotai/Kimi-K3` | [Hosted inference model](https://huggingface.co/moonshotai/Kimi-K3?inference_provider=baseten) |
 | OpenAI-compatible endpoint | Enter a model served by the endpoint | Endpoint-specific catalog |
 | Installed AI SDK extension | Enter a model supported by the extension | Extension-specific catalog |
 
-MiniMax's newest initial model is explicitly a preview. Perplexity's existing synchronous Sonar integration remains on `sonar`: its official migration guide says these calls continue through compatibility reformulation to the Agent API after Sonar support ended. A native Agent API migration requires a provider adapter change, not a different Sonar model ID.
+Perplexity's existing synchronous Sonar integration remains on `sonar`: its official migration guide says these calls continue through compatibility reformulation to the Agent API after Sonar support ended. A native Agent API migration requires a provider adapter change, not a different Sonar model ID.
